@@ -1,0 +1,10 @@
+name: IronExchange
+version: 1.0.0
+main: kr.ironexchange.IronExchange
+api-version: "26.4"
+description: 철 교환 + 농작물 성장
+commands:
+  교환:
+    description: 철 교환
+    usage: /교환 <다이아|파편|네더라이트> [개수|전체]
+    aliases: [exchange, trade]
